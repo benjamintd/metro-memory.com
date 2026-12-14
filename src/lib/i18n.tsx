@@ -35,6 +35,35 @@ export const i18n = rosetta({
       name: 'Name',
     },
   },
+  'zh-CN': {
+    restartWarning: '重新开始会清除所有进度，确定继续吗？',
+    introInstruction: '输入站名或拼音，然后按回车键',
+    backToTheGame: '返回游戏',
+    stations: ({ count }: { count: number }) => `${count} 个车站`,
+    stationsFound: '已找到的车站',
+    inputPlaceholder: '车站名',
+    alreadyFound: '已经找到了',
+    startOver: '重新开始',
+    showSolutions: '显示答案',
+    hideSolutions: '隐藏答案',
+    supportProject: '支持项目',
+    about: '关于',
+    congrats: ({ foundProportion }: { foundProportion: number }) =>
+      `太棒了，你已经完成了 ${10 * Math.floor(foundProportion * 10)}%！`,
+    freeGame: '本游戏免费。',
+    supportWithDonation: ({ title }: { title: string }) => (
+      <span>
+        欢迎捐款支持 <strong>{title}</strong> 的开发。
+      </span>
+    ),
+    opensANewTab: '此链接会在新标签页打开，游戏进度会保存在浏览器中。',
+    keepGoingForFree: '继续免费玩',
+    sort: {
+      order: '添加时间',
+      line: '线路',
+      name: '站名',
+    },
+  },
   fr: {
     restartWarning:
       'Vous allez perdre tout votre progression. Êtes-vous sûr de vouloir recommencer ?',

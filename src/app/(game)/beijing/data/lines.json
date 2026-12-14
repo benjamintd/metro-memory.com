@@ -1,0 +1,198 @@
+{
+  "BeijingLine1": {
+    "name": "1号线八通线 Line 1 / Batong",
+    "color": "#CC0000",
+    "backgroundColor": "#660000",
+    "textColor": "#FFFFFF",
+    "order": 0
+  },
+  "BeijingLine2": {
+    "name": "2号线 Line 2",
+    "color": "#0065B3",
+    "backgroundColor": "#003259",
+    "textColor": "#FFFFFF",
+    "order": 1
+  },
+  "BeijingLine3": {
+    "name": "3号线 Line 3",
+    "color": "#E3002A",
+    "backgroundColor": "#710015",
+    "textColor": "#FFFFFF",
+    "order": 2
+  },
+  "BeijingLine4": {
+    "name": "4号线大兴线 Line 4 / Daxing",
+    "color": "#008187",
+    "backgroundColor": "#004043",
+    "textColor": "#FFFFFF",
+    "order": 3
+  },
+  "BeijingLine5": {
+    "name": "5号线 Line 5",
+    "color": "#A61D7F",
+    "backgroundColor": "#530e3f",
+    "textColor": "#FFFFFF",
+    "order": 4
+  },
+  "BeijingLine6": {
+    "name": "6号线 Line 6",
+    "color": "#D0970A",
+    "backgroundColor": "#684b05",
+    "textColor": "#FFFFFF",
+    "order": 5
+  },
+  "BeijingLine7": {
+    "name": "7号线 Line 7",
+    "color": "#F9BE58",
+    "backgroundColor": "#7c5f2c",
+    "textColor": "#FFFFFF",
+    "order": 6
+  },
+  "BeijingLine8": {
+    "name": "8号线 Line 8",
+    "color": "#018237",
+    "backgroundColor": "#00411b",
+    "textColor": "#FFFFFF",
+    "order": 7
+  },
+  "BeijingLine9": {
+    "name": "9号线 Line 9",
+    "color": "#86B81C",
+    "backgroundColor": "#435c0e",
+    "textColor": "#FFFFFF",
+    "order": 8
+  },
+  "BeijingLine10": {
+    "name": "10号线 Line 10",
+    "color": "#019AC3",
+    "backgroundColor": "#004d61",
+    "textColor": "#FFFFFF",
+    "order": 9
+  },
+  "BeijingLine11": {
+    "name": "11号线 Line 11",
+    "color": "#EE3F42",
+    "backgroundColor": "#771f21",
+    "textColor": "#FFFFFF",
+    "order": 10
+  },
+  "BeijingLine12": {
+    "name": "12号线 Line 12",
+    "color": "#B35A1F",
+    "backgroundColor": "#592d0f",
+    "textColor": "#FFFFFF",
+    "order": 11
+  },
+  "BeijingLine13": {
+    "name": "13号线 Line 13",
+    "color": "#FCD600",
+    "backgroundColor": "#7e6b00",
+    "textColor": "#FFFFFF",
+    "order": 12
+  },
+  "BeijingLine14": {
+    "name": "14号线 Line 14",
+    "color": "#E4A8A3",
+    "backgroundColor": "#725451",
+    "textColor": "#FFFFFF",
+    "order": 13
+  },
+  "BeijingLine15": {
+    "name": "15号线 Line 15",
+    "color": "#793E8C",
+    "backgroundColor": "#3c1f46",
+    "textColor": "#FFFFFF",
+    "order": 14
+  },
+  "BeijingLine16": {
+    "name": "16号线 Line 16",
+    "color": "#6CB46B",
+    "backgroundColor": "#365a35",
+    "textColor": "#FFFFFF",
+    "order": 15
+  },
+  "BeijingLine17": {
+    "name": "17号线 Line 17",
+    "color": "#00AD8E",
+    "backgroundColor": "#005647",
+    "textColor": "#FFFFFF",
+    "order": 16
+  },
+  "BeijingLine18": {
+    "name": "18号线 Line 18",
+    "color": "#786DAF",
+    "backgroundColor": "#3c3657",
+    "textColor": "#FFFFFF",
+    "order": 17
+  },
+  "BeijingLine19": {
+    "name": "19号线 Line 19",
+    "color": "#B97CAF",
+    "backgroundColor": "#5c3e57",
+    "textColor": "#FFFFFF",
+    "order": 18
+  },
+  "BeijingLineS1": {
+    "name": "S1线 S1",
+    "color": "#B35A1F",
+    "backgroundColor": "#592d0f",
+    "textColor": "#FFFFFF",
+    "order": 19
+  },
+  "BeijingLineCP": {
+    "name": "昌平线 Changping Line",
+    "color": "#EB81B9",
+    "backgroundColor": "#75405c",
+    "textColor": "#FFFFFF",
+    "order": 20
+  },
+  "BeijingLineDX": {
+    "name": "大兴机场线 Daxing Airport Line",
+    "color": "#2249A3",
+    "backgroundColor": "#112451",
+    "textColor": "#FFFFFF",
+    "order": 21
+  },
+  "BeijingLineFS": {
+    "name": "房山线 Fangshan Line",
+    "color": "#EE782E",
+    "backgroundColor": "#773c17",
+    "textColor": "#FFFFFF",
+    "order": 22
+  },
+  "BeijingLineCA": {
+    "name": "首都机场线 Capital Airport Express",
+    "color": "#A49ABD",
+    "backgroundColor": "#524d5e",
+    "textColor": "#FFFFFF",
+    "order": 23
+  },
+  "BeijingLineXJ": {
+    "name": "西郊线 Xijiao Line",
+    "color": "#FC0601",
+    "backgroundColor": "#7e0300",
+    "textColor": "#FFFFFF",
+    "order": 24
+  },
+  "BeijingLineYF": {
+    "name": "燕房线 Yanfang Line",
+    "color": "#EE782E",
+    "backgroundColor": "#773c17",
+    "textColor": "#FFFFFF",
+    "order": 25
+  },
+  "BeijingLineYZ": {
+    "name": "亦庄线 Yizhuang Line",
+    "color": "#F0087D",
+    "backgroundColor": "#78043e",
+    "textColor": "#FFFFFF",
+    "order": 26
+  },
+  "BeijingLineT1": {
+    "name": "亦庄T1线 Yizhuang T1",
+    "color": "#D22630",
+    "backgroundColor": "#691318",
+    "textColor": "#FFFFFF",
+    "order": 27
+  }
+}
