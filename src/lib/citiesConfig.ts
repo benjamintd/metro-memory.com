@@ -1,4 +1,5 @@
 import barcelona from '@/app/(game)/barcelona/opengraph-image.jpg'
+import beijing from '@/app/(game)/beijing/opengraph-image.jpg'
 import berlin from '@/app/(game)/berlin/opengraph-image.jpg'
 import boston from '@/app/(game)/boston/opengraph-image.jpg'
 import budapest from '@/app/(game)/budapest/opengraph-image.jpg'
@@ -85,6 +86,11 @@ export const cities: ICity[] = [
     name: 'Busan',
     image: busan,
     link: '/busan',
+  },
+  {
+    name: 'Beijing',
+    image: beijing,
+    link: '/beijing',
   },
   {
     name: 'Hong Kong',

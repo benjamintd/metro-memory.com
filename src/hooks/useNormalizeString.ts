@@ -235,6 +235,12 @@ const replacers: { [key: string]: (str: string) => string } = {
       .replace(/\s+/g, ' ')
       .trim(),
 
+  beijing: (str) =>
+    str
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f\s'’-]/g, ''),
+
   hongkong: (str) =>
     str
       .toLowerCase()
@@ -254,7 +260,8 @@ export const normalizeString = (city: string) => {
     city === 'seoul' ||
     city === 'busan' ||
     city === 'tokyo' ||
-    city === 'hongkong'
+    city === 'hongkong' ||
+    city === 'beijing'
   ) {
     return getCustomReplacer(city)
   }
