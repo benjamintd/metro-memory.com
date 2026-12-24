@@ -2444,14 +2444,6 @@
             [
               1.378302,
               103.762153
-            ],
-            [
-              1.3289,
-              103.965
-            ],
-            [
-              1.3203,
-              103.9569
             ]
           ],
           "stop_points": [
@@ -2594,14 +2586,6 @@
             {
               "id": "SingaporeStation_BukitPanjang",
               "path_index": 277
-            },
-            {
-              "id": "SingaporeStation_Xilin",
-              "path_index": 278
-            },
-            {
-              "id": "SingaporeStation_SungeiBedok",
-              "path_index": 279
             }
           ],
           "id": "Cmpattern_Singaporemrtdowntownline_10346__Stations",
