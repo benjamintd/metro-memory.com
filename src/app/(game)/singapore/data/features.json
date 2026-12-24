@@ -23,51 +23,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.854751,
-          1.275171
-        ]
-      },
-      "properties": {
-        "id": 29,
-        "name": "Marina Bay",
-        "line": "SingaporeMRTCircleLine",
-        "order": 0
-      },
-      "id": 29
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.962182,
-          1.335552
-        ]
-      },
-      "properties": {
-        "id": 34,
-        "name": "Expo",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 0
-      },
-      "id": 34
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.636631,
           1.340115
         ]
       },
       "properties": {
-        "id": 69,
+        "id": 75,
         "name": "Tuas Link",
         "line": "SingaporeMRTEastwestLine",
         "order": 0
       },
-      "id": 69
+      "id": 75
     },
     {
       "type": "Feature",
@@ -79,12 +45,12 @@
         ]
       },
       "properties": {
-        "id": 102,
+        "id": 108,
         "name": "Changi Airport",
         "line": "SingaporeMRTEastwestLine",
         "order": 0
       },
-      "id": 102
+      "id": 108
     },
     {
       "type": "Feature",
@@ -96,12 +62,12 @@
         ]
       },
       "properties": {
-        "id": 105,
+        "id": 111,
         "name": "Punggol Coast",
         "line": "SingaporeMRTNortheastLine",
         "order": 0
       },
-      "id": 105
+      "id": 111
     },
     {
       "type": "Feature",
@@ -113,12 +79,12 @@
         ]
       },
       "properties": {
-        "id": 122,
+        "id": 128,
         "name": "Jurong East",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 0
       },
-      "id": 122
+      "id": 128
     },
     {
       "type": "Feature",
@@ -130,12 +96,12 @@
         ]
       },
       "properties": {
-        "id": 149,
+        "id": 155,
         "name": "Woodlands North",
         "line": "CM_SingaporeMRT_tel",
         "order": 0
       },
-      "id": 149
+      "id": 155
     },
     {
       "type": "Feature",
@@ -147,12 +113,12 @@
         ]
       },
       "properties": {
-        "id": 176,
+        "id": 184,
         "name": "Choa Chu Kang",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 0
       },
-      "id": 176
+      "id": 184
     },
     {
       "type": "Feature",
@@ -164,12 +130,12 @@
         ]
       },
       "properties": {
-        "id": 195,
+        "id": 203,
         "name": "Punggol",
         "line": "SingaporeLRTPunggolLine",
         "order": 0
       },
-      "id": 195
+      "id": 203
     },
     {
       "type": "Feature",
@@ -181,12 +147,12 @@
         ]
       },
       "properties": {
-        "id": 213,
+        "id": 221,
         "name": "Sengkang",
         "line": "SingaporeLRTSengkangLine",
         "order": 0
       },
-      "id": 213
+      "id": 221
     },
     {
       "type": "Feature",
@@ -198,12 +164,12 @@
         ]
       },
       "properties": {
-        "id": 148,
+        "id": 154,
         "name": "Marina South Pier",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 541
       },
-      "id": 148
+      "id": 154
     },
     {
       "type": "Feature",
@@ -215,12 +181,12 @@
         ]
       },
       "properties": {
-        "id": 147,
+        "id": 153,
         "name": "Marina Bay",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 529
       },
-      "id": 147
+      "id": 153
     },
     {
       "type": "Feature",
@@ -232,12 +198,12 @@
         ]
       },
       "properties": {
-        "id": 101,
+        "id": 107,
         "name": "Pasir Ris",
         "line": "SingaporeMRTEastwestLine",
         "order": 519
       },
-      "id": 101
+      "id": 107
     },
     {
       "type": "Feature",
@@ -249,12 +215,12 @@
         ]
       },
       "properties": {
-        "id": 146,
+        "id": 152,
         "name": "Raffles Place",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 517
       },
-      "id": 146
+      "id": 152
     },
     {
       "type": "Feature",
@@ -266,12 +232,12 @@
         ]
       },
       "properties": {
-        "id": 145,
+        "id": 151,
         "name": "City Hall",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 507
       },
-      "id": 145
+      "id": 151
     },
     {
       "type": "Feature",
@@ -283,12 +249,12 @@
         ]
       },
       "properties": {
-        "id": 144,
+        "id": 150,
         "name": "Dhoby Ghaut",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 500
       },
-      "id": 144
+      "id": 150
     },
     {
       "type": "Feature",
@@ -300,12 +266,12 @@
         ]
       },
       "properties": {
-        "id": 143,
+        "id": 149,
         "name": "Somerset",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 497
       },
-      "id": 143
+      "id": 149
     },
     {
       "type": "Feature",
@@ -317,12 +283,29 @@
         ]
       },
       "properties": {
-        "id": 100,
+        "id": 106,
         "name": "Tampines",
         "line": "SingaporeMRTEastwestLine",
         "order": 487
       },
-      "id": 100
+      "id": 106
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9569,
+          1.3203
+        ]
+      },
+      "properties": {
+        "id": 183,
+        "name": "Sungei Bedok",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 486
+      },
+      "id": 183
     },
     {
       "type": "Feature",
@@ -334,12 +317,29 @@
         ]
       },
       "properties": {
-        "id": 142,
+        "id": 148,
         "name": "Orchard",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 485
       },
-      "id": 142
+      "id": 148
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9483,
+          1.3167
+        ]
+      },
+      "properties": {
+        "id": 182,
+        "name": "Bedok South",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 485
+      },
+      "id": 182
     },
     {
       "type": "Feature",
@@ -351,12 +351,12 @@
         ]
       },
       "properties": {
-        "id": 175,
+        "id": 181,
         "name": "Bayshore",
         "line": "CM_SingaporeMRT_tel",
         "order": 484
       },
-      "id": 175
+      "id": 181
     },
     {
       "type": "Feature",
@@ -368,12 +368,12 @@
         ]
       },
       "properties": {
-        "id": 99,
+        "id": 105,
         "name": "Simei",
         "line": "SingaporeMRTEastwestLine",
         "order": 478
       },
-      "id": 99
+      "id": 105
     },
     {
       "type": "Feature",
@@ -385,12 +385,12 @@
         ]
       },
       "properties": {
-        "id": 141,
+        "id": 147,
         "name": "Newton",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 477
       },
-      "id": 141
+      "id": 147
     },
     {
       "type": "Feature",
@@ -402,12 +402,12 @@
         ]
       },
       "properties": {
-        "id": 140,
+        "id": 146,
         "name": "Novena",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 473
       },
-      "id": 140
+      "id": 146
     },
     {
       "type": "Feature",
@@ -419,12 +419,12 @@
         ]
       },
       "properties": {
-        "id": 139,
+        "id": 145,
         "name": "Toa Payoh",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 467
       },
-      "id": 139
+      "id": 145
     },
     {
       "type": "Feature",
@@ -436,12 +436,12 @@
         ]
       },
       "properties": {
-        "id": 138,
+        "id": 144,
         "name": "Braddell",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 461
       },
-      "id": 138
+      "id": 144
     },
     {
       "type": "Feature",
@@ -453,12 +453,12 @@
         ]
       },
       "properties": {
-        "id": 174,
+        "id": 180,
         "name": "Siglap",
         "line": "CM_SingaporeMRT_tel",
         "order": 458
       },
-      "id": 174
+      "id": 180
     },
     {
       "type": "Feature",
@@ -470,12 +470,12 @@
         ]
       },
       "properties": {
-        "id": 137,
+        "id": 143,
         "name": "Bishan",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 451
       },
-      "id": 137
+      "id": 143
     },
     {
       "type": "Feature",
@@ -487,12 +487,12 @@
         ]
       },
       "properties": {
-        "id": 173,
+        "id": 179,
         "name": "Marine Terrace",
         "line": "CM_SingaporeMRT_tel",
         "order": 443
       },
-      "id": 173
+      "id": 179
     },
     {
       "type": "Feature",
@@ -504,12 +504,12 @@
         ]
       },
       "properties": {
-        "id": 98,
+        "id": 104,
         "name": "Tanah Merah",
         "line": "SingaporeMRTEastwestLine",
         "order": 440
       },
-      "id": 98
+      "id": 104
     },
     {
       "type": "Feature",
@@ -521,12 +521,12 @@
         ]
       },
       "properties": {
-        "id": 172,
+        "id": 178,
         "name": "Marine Parade",
         "line": "CM_SingaporeMRT_tel",
         "order": 435
       },
-      "id": 172
+      "id": 178
     },
     {
       "type": "Feature",
@@ -538,12 +538,12 @@
         ]
       },
       "properties": {
-        "id": 97,
+        "id": 103,
         "name": "Bedok",
         "line": "SingaporeMRTEastwestLine",
         "order": 425
       },
-      "id": 97
+      "id": 103
     },
     {
       "type": "Feature",
@@ -555,12 +555,12 @@
         ]
       },
       "properties": {
-        "id": 171,
+        "id": 177,
         "name": "Tanjong Katong",
         "line": "CM_SingaporeMRT_tel",
         "order": 425
       },
-      "id": 171
+      "id": 177
     },
     {
       "type": "Feature",
@@ -572,12 +572,12 @@
         ]
       },
       "properties": {
-        "id": 170,
+        "id": 176,
         "name": "Katong Park",
         "line": "CM_SingaporeMRT_tel",
         "order": 415
       },
-      "id": 170
+      "id": 176
     },
     {
       "type": "Feature",
@@ -589,12 +589,12 @@
         ]
       },
       "properties": {
-        "id": 136,
+        "id": 142,
         "name": "Ang Mo Kio",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 414
       },
-      "id": 136
+      "id": 142
     },
     {
       "type": "Feature",
@@ -606,12 +606,12 @@
         ]
       },
       "properties": {
-        "id": 96,
+        "id": 102,
         "name": "Kembangan",
         "line": "SingaporeMRTEastwestLine",
         "order": 403
       },
-      "id": 96
+      "id": 102
     },
     {
       "type": "Feature",
@@ -623,12 +623,12 @@
         ]
       },
       "properties": {
-        "id": 135,
+        "id": 141,
         "name": "Yio Chu Kang",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 398
       },
-      "id": 135
+      "id": 141
     },
     {
       "type": "Feature",
@@ -640,12 +640,12 @@
         ]
       },
       "properties": {
-        "id": 169,
+        "id": 175,
         "name": "Tanjong Rhu",
         "line": "CM_SingaporeMRT_tel",
         "order": 398
       },
-      "id": 169
+      "id": 175
     },
     {
       "type": "Feature",
@@ -657,12 +657,12 @@
         ]
       },
       "properties": {
-        "id": 95,
+        "id": 101,
         "name": "Eunos",
         "line": "SingaporeMRTEastwestLine",
         "order": 389
       },
-      "id": 95
+      "id": 101
     },
     {
       "type": "Feature",
@@ -674,12 +674,12 @@
         ]
       },
       "properties": {
-        "id": 94,
+        "id": 100,
         "name": "Paya Lebar",
         "line": "SingaporeMRTEastwestLine",
         "order": 376
       },
-      "id": 94
+      "id": 100
     },
     {
       "type": "Feature",
@@ -691,12 +691,12 @@
         ]
       },
       "properties": {
-        "id": 93,
+        "id": 99,
         "name": "Aljunied",
         "line": "SingaporeMRTEastwestLine",
         "order": 368
       },
-      "id": 93
+      "id": 99
     },
     {
       "type": "Feature",
@@ -708,12 +708,12 @@
         ]
       },
       "properties": {
-        "id": 168,
+        "id": 174,
         "name": "Gardens by the Bay",
         "line": "CM_SingaporeMRT_tel",
         "order": 361
       },
-      "id": 168
+      "id": 174
     },
     {
       "type": "Feature",
@@ -725,12 +725,12 @@
         ]
       },
       "properties": {
-        "id": 92,
+        "id": 98,
         "name": "Kallang",
         "line": "SingaporeMRTEastwestLine",
         "order": 355
       },
-      "id": 92
+      "id": 98
     },
     {
       "type": "Feature",
@@ -742,12 +742,12 @@
         ]
       },
       "properties": {
-        "id": 167,
+        "id": 173,
         "name": "Marina Bay",
         "line": "CM_SingaporeMRT_tel",
         "order": 344
       },
-      "id": 167
+      "id": 173
     },
     {
       "type": "Feature",
@@ -759,12 +759,12 @@
         ]
       },
       "properties": {
-        "id": 91,
+        "id": 97,
         "name": "Lavender",
         "line": "SingaporeMRTEastwestLine",
         "order": 340
       },
-      "id": 91
+      "id": 97
     },
     {
       "type": "Feature",
@@ -776,12 +776,12 @@
         ]
       },
       "properties": {
-        "id": 166,
+        "id": 172,
         "name": "Shenton Way",
         "line": "CM_SingaporeMRT_tel",
         "order": 340
       },
-      "id": 166
+      "id": 172
     },
     {
       "type": "Feature",
@@ -793,12 +793,12 @@
         ]
       },
       "properties": {
-        "id": 90,
+        "id": 96,
         "name": "Bugis",
         "line": "SingaporeMRTEastwestLine",
         "order": 338
       },
-      "id": 90
+      "id": 96
     },
     {
       "type": "Feature",
@@ -810,12 +810,12 @@
         ]
       },
       "properties": {
-        "id": 89,
+        "id": 95,
         "name": "City Hall",
         "line": "SingaporeMRTEastwestLine",
         "order": 329
       },
-      "id": 89
+      "id": 95
     },
     {
       "type": "Feature",
@@ -827,12 +827,12 @@
         ]
       },
       "properties": {
-        "id": 134,
+        "id": 140,
         "name": "Khatib",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 328
       },
-      "id": 134
+      "id": 140
     },
     {
       "type": "Feature",
@@ -844,12 +844,12 @@
         ]
       },
       "properties": {
-        "id": 165,
+        "id": 171,
         "name": "Maxwell",
         "line": "CM_SingaporeMRT_tel",
         "order": 324
       },
-      "id": 165
+      "id": 171
     },
     {
       "type": "Feature",
@@ -861,12 +861,12 @@
         ]
       },
       "properties": {
-        "id": 88,
+        "id": 94,
         "name": "Raffles Place",
         "line": "SingaporeMRTEastwestLine",
         "order": 319
       },
-      "id": 88
+      "id": 94
     },
     {
       "type": "Feature",
@@ -878,12 +878,12 @@
         ]
       },
       "properties": {
-        "id": 164,
+        "id": 170,
         "name": "Outram Park",
         "line": "CM_SingaporeMRT_tel",
         "order": 314
       },
-      "id": 164
+      "id": 170
     },
     {
       "type": "Feature",
@@ -895,12 +895,12 @@
         ]
       },
       "properties": {
-        "id": 133,
+        "id": 139,
         "name": "Yishun",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 312
       },
-      "id": 133
+      "id": 139
     },
     {
       "type": "Feature",
@@ -912,12 +912,12 @@
         ]
       },
       "properties": {
-        "id": 87,
+        "id": 93,
         "name": "Tanjong Pagar",
         "line": "SingaporeMRTEastwestLine",
         "order": 309
       },
-      "id": 87
+      "id": 93
     },
     {
       "type": "Feature",
@@ -929,12 +929,12 @@
         ]
       },
       "properties": {
-        "id": 86,
+        "id": 92,
         "name": "Outram Park",
         "line": "SingaporeMRTEastwestLine",
         "order": 300
       },
-      "id": 86
+      "id": 92
     },
     {
       "type": "Feature",
@@ -946,12 +946,12 @@
         ]
       },
       "properties": {
-        "id": 163,
+        "id": 169,
         "name": "Havelock",
         "line": "CM_SingaporeMRT_tel",
         "order": 300
       },
-      "id": 163
+      "id": 169
     },
     {
       "type": "Feature",
@@ -963,12 +963,12 @@
         ]
       },
       "properties": {
-        "id": 132,
+        "id": 138,
         "name": "Canberra",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 292
       },
-      "id": 132
+      "id": 138
     },
     {
       "type": "Feature",
@@ -980,12 +980,12 @@
         ]
       },
       "properties": {
-        "id": 85,
+        "id": 91,
         "name": "Tiong Bahru",
         "line": "SingaporeMRTEastwestLine",
         "order": 291
       },
-      "id": 85
+      "id": 91
     },
     {
       "type": "Feature",
@@ -997,29 +997,46 @@
         ]
       },
       "properties": {
-        "id": 162,
+        "id": 168,
         "name": "Great World",
         "line": "CM_SingaporeMRT_tel",
         "order": 291
       },
-      "id": 162
+      "id": 168
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.831396,
-          1.302967
+          103.9569,
+          1.3203
         ]
       },
       "properties": {
-        "id": 161,
-        "name": "Orchard",
-        "line": "CM_SingaporeMRT_tel",
-        "order": 277
+        "id": 74,
+        "name": "Sungei Bedok",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 279
       },
-      "id": 161
+      "id": 74
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.965,
+          1.3289
+        ]
+      },
+      "properties": {
+        "id": 73,
+        "name": "Xilin",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 278
+      },
+      "id": 73
     },
     {
       "type": "Feature",
@@ -1031,12 +1048,29 @@
         ]
       },
       "properties": {
-        "id": 68,
+        "id": 72,
         "name": "Bukit Panjang",
         "line": "SingaporeMRTDowntownLine",
-        "order": 275
+        "order": 277
       },
-      "id": 68
+      "id": 72
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.831396,
+          1.302967
+        ]
+      },
+      "properties": {
+        "id": 167,
+        "name": "Orchard",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 277
+      },
+      "id": 167
     },
     {
       "type": "Feature",
@@ -1048,12 +1082,12 @@
         ]
       },
       "properties": {
-        "id": 84,
+        "id": 90,
         "name": "Redhill",
         "line": "SingaporeMRTEastwestLine",
         "order": 272
       },
-      "id": 84
+      "id": 90
     },
     {
       "type": "Feature",
@@ -1065,12 +1099,12 @@
         ]
       },
       "properties": {
-        "id": 67,
+        "id": 71,
         "name": "Cashew",
         "line": "SingaporeMRTDowntownLine",
-        "order": 269
+        "order": 271
       },
-      "id": 67
+      "id": 71
     },
     {
       "type": "Feature",
@@ -1082,12 +1116,12 @@
         ]
       },
       "properties": {
-        "id": 131,
+        "id": 137,
         "name": "Sembawang",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 267
       },
-      "id": 131
+      "id": 137
     },
     {
       "type": "Feature",
@@ -1099,12 +1133,12 @@
         ]
       },
       "properties": {
-        "id": 160,
+        "id": 166,
         "name": "Orchard Boulevard",
         "line": "CM_SingaporeMRT_tel",
         "order": 262
       },
-      "id": 160
+      "id": 166
     },
     {
       "type": "Feature",
@@ -1116,12 +1150,12 @@
         ]
       },
       "properties": {
-        "id": 66,
+        "id": 70,
         "name": "Hillview",
         "line": "SingaporeMRTDowntownLine",
-        "order": 259
+        "order": 261
       },
-      "id": 66
+      "id": 70
     },
     {
       "type": "Feature",
@@ -1133,12 +1167,12 @@
         ]
       },
       "properties": {
-        "id": 65,
+        "id": 69,
         "name": "Hume",
         "line": "SingaporeMRTDowntownLine",
-        "order": 252
+        "order": 254
       },
-      "id": 65
+      "id": 69
     },
     {
       "type": "Feature",
@@ -1150,12 +1184,12 @@
         ]
       },
       "properties": {
-        "id": 83,
+        "id": 89,
         "name": "Queenstown",
         "line": "SingaporeMRTEastwestLine",
         "order": 252
       },
-      "id": 83
+      "id": 89
     },
     {
       "type": "Feature",
@@ -1167,12 +1201,80 @@
         ]
       },
       "properties": {
-        "id": 159,
+        "id": 165,
         "name": "Napier",
         "line": "CM_SingaporeMRT_tel",
         "order": 247
       },
-      "id": 159
+      "id": 165
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.854751,
+          1.275171
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "name": "Marina Bay",
+        "line": "SingaporeMRTCircleLine",
+        "order": 246
+      },
+      "id": 32
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8472,
+          1.2733
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "name": "Prince Edward Road",
+        "line": "SingaporeMRTCircleLine",
+        "order": 245
+      },
+      "id": 31
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8367,
+          1.2728
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "name": "Cantonment",
+        "line": "SingaporeMRTCircleLine",
+        "order": 244
+      },
+      "id": 30
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8311,
+          1.27
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "name": "Keppel",
+        "line": "SingaporeMRTCircleLine",
+        "order": 243
+      },
+      "id": 29
     },
     {
       "type": "Feature",
@@ -1201,12 +1303,12 @@
         ]
       },
       "properties": {
-        "id": 130,
+        "id": 136,
         "name": "Admiralty",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 241
       },
-      "id": 130
+      "id": 136
     },
     {
       "type": "Feature",
@@ -1218,12 +1320,12 @@
         ]
       },
       "properties": {
-        "id": 64,
+        "id": 68,
         "name": "Beauty World",
         "line": "SingaporeMRTDowntownLine",
-        "order": 237
+        "order": 239
       },
-      "id": 64
+      "id": 68
     },
     {
       "type": "Feature",
@@ -1235,12 +1337,29 @@
         ]
       },
       "properties": {
-        "id": 82,
+        "id": 88,
         "name": "Commonwealth",
         "line": "SingaporeMRTEastwestLine",
         "order": 237
       },
-      "id": 82
+      "id": 88
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.784119,
+          1.335796
+        ]
+      },
+      "properties": {
+        "id": 67,
+        "name": "King Albert Park",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 235
+      },
+      "id": 67
     },
     {
       "type": "Feature",
@@ -1264,34 +1383,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.784119,
-          1.335796
-        ]
-      },
-      "properties": {
-        "id": 63,
-        "name": "King Albert Park",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 233
-      },
-      "id": 63
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.797587,
           1.330572
         ]
       },
       "properties": {
-        "id": 62,
+        "id": 66,
         "name": "Sixth Avenue",
         "line": "SingaporeMRTDowntownLine",
-        "order": 230
+        "order": 232
       },
-      "id": 62
+      "id": 66
     },
     {
       "type": "Feature",
@@ -1320,12 +1422,12 @@
         ]
       },
       "properties": {
-        "id": 61,
+        "id": 65,
         "name": "Tan Kah Kee",
         "line": "SingaporeMRTDowntownLine",
-        "order": 226
+        "order": 228
       },
-      "id": 61
+      "id": 65
     },
     {
       "type": "Feature",
@@ -1349,34 +1451,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.787633,
-          1.437501
+          103.815749,
+          1.322583
         ]
       },
       "properties": {
-        "id": 129,
-        "name": "Woodlands",
-        "line": "SingaporeMRTNorthsouthLine",
-        "order": 223
+        "id": 64,
+        "name": "Botanic Gardens",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 224
       },
-      "id": 129
+      "id": 64
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.815749,
-          1.322583
+          103.787633,
+          1.437501
         ]
       },
       "properties": {
-        "id": 60,
-        "name": "Botanic Gardens",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 222
+        "id": 135,
+        "name": "Woodlands",
+        "line": "SingaporeMRTNorthsouthLine",
+        "order": 223
       },
-      "id": 60
+      "id": 135
     },
     {
       "type": "Feature",
@@ -1388,12 +1490,12 @@
         ]
       },
       "properties": {
-        "id": 158,
+        "id": 164,
         "name": "Stevens",
         "line": "CM_SingaporeMRT_tel",
         "order": 222
       },
-      "id": 158
+      "id": 164
     },
     {
       "type": "Feature",
@@ -1405,12 +1507,12 @@
         ]
       },
       "properties": {
-        "id": 81,
+        "id": 87,
         "name": "Buona Vista",
         "line": "SingaporeMRTEastwestLine",
         "order": 221
       },
-      "id": 81
+      "id": 87
     },
     {
       "type": "Feature",
@@ -1422,12 +1524,12 @@
         ]
       },
       "properties": {
-        "id": 59,
+        "id": 63,
         "name": "Stevens",
         "line": "SingaporeMRTDowntownLine",
-        "order": 218
+        "order": 220
       },
-      "id": 59
+      "id": 63
     },
     {
       "type": "Feature",
@@ -1456,12 +1558,12 @@
         ]
       },
       "properties": {
-        "id": 58,
+        "id": 62,
         "name": "Newton",
         "line": "SingaporeMRTDowntownLine",
-        "order": 213
+        "order": 215
       },
-      "id": 58
+      "id": 62
     },
     {
       "type": "Feature",
@@ -1473,12 +1575,12 @@
         ]
       },
       "properties": {
-        "id": 57,
+        "id": 61,
         "name": "Little India",
         "line": "SingaporeMRTDowntownLine",
-        "order": 210
+        "order": 212
       },
-      "id": 57
+      "id": 61
     },
     {
       "type": "Feature",
@@ -1490,12 +1592,12 @@
         ]
       },
       "properties": {
-        "id": 56,
+        "id": 60,
         "name": "Rochor",
         "line": "SingaporeMRTDowntownLine",
-        "order": 206
+        "order": 208
       },
-      "id": 56
+      "id": 60
     },
     {
       "type": "Feature",
@@ -1524,12 +1626,12 @@
         ]
       },
       "properties": {
-        "id": 80,
+        "id": 86,
         "name": "Dover",
         "line": "SingaporeMRTEastwestLine",
         "order": 204
       },
-      "id": 80
+      "id": 86
     },
     {
       "type": "Feature",
@@ -1558,12 +1660,12 @@
         ]
       },
       "properties": {
-        "id": 55,
+        "id": 59,
         "name": "Bugis",
         "line": "SingaporeMRTDowntownLine",
-        "order": 197
+        "order": 199
       },
-      "id": 55
+      "id": 59
     },
     {
       "type": "Feature",
@@ -1575,12 +1677,12 @@
         ]
       },
       "properties": {
-        "id": 128,
+        "id": 134,
         "name": "Marsiling",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 194
       },
-      "id": 128
+      "id": 134
     },
     {
       "type": "Feature",
@@ -1609,12 +1711,12 @@
         ]
       },
       "properties": {
-        "id": 157,
+        "id": 163,
         "name": "Caldecott",
         "line": "CM_SingaporeMRT_tel",
         "order": 192
       },
-      "id": 157
+      "id": 163
     },
     {
       "type": "Feature",
@@ -1638,34 +1740,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.765156,
-          1.315067
+          103.861082,
+          1.292781
         ]
       },
       "properties": {
-        "id": 79,
-        "name": "Clementi",
-        "line": "SingaporeMRTEastwestLine",
-        "order": 184
+        "id": 58,
+        "name": "Promenade",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 185
       },
-      "id": 79
+      "id": 58
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.861082,
-          1.292781
+          103.765156,
+          1.315067
         ]
       },
       "properties": {
-        "id": 54,
-        "name": "Promenade",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 183
+        "id": 85,
+        "name": "Clementi",
+        "line": "SingaporeMRTEastwestLine",
+        "order": 184
       },
-      "id": 54
+      "id": 85
     },
     {
       "type": "Feature",
@@ -1694,12 +1796,12 @@
         ]
       },
       "properties": {
-        "id": 53,
+        "id": 57,
         "name": "Bayfront",
         "line": "SingaporeMRTDowntownLine",
-        "order": 172
+        "order": 174
       },
-      "id": 53
+      "id": 57
     },
     {
       "type": "Feature",
@@ -1711,12 +1813,12 @@
         ]
       },
       "properties": {
-        "id": 127,
+        "id": 133,
         "name": "Kranji",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 170
       },
-      "id": 127
+      "id": 133
     },
     {
       "type": "Feature",
@@ -1740,34 +1842,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.832853,
-          1.35455
+          103.85323,
+          1.279174
         ]
       },
       "properties": {
-        "id": 156,
-        "name": "Upper Thomson",
-        "line": "CM_SingaporeMRT_tel",
+        "id": 56,
+        "name": "Downtown",
+        "line": "SingaporeMRTDowntownLine",
         "order": 161
       },
-      "id": 156
+      "id": 56
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.85323,
-          1.279174
+          103.832853,
+          1.35455
         ]
       },
       "properties": {
-        "id": 52,
-        "name": "Downtown",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 159
+        "id": 162,
+        "name": "Upper Thomson",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 161
       },
-      "id": 52
+      "id": 162
     },
     {
       "type": "Feature",
@@ -1779,12 +1881,12 @@
         ]
       },
       "properties": {
-        "id": 51,
+        "id": 55,
         "name": "Telok Ayer",
         "line": "SingaporeMRTDowntownLine",
-        "order": 154
+        "order": 156
       },
-      "id": 51
+      "id": 55
     },
     {
       "type": "Feature",
@@ -1796,12 +1898,12 @@
         ]
       },
       "properties": {
-        "id": 50,
+        "id": 54,
         "name": "Chinatown",
         "line": "SingaporeMRTDowntownLine",
-        "order": 150
+        "order": 152
       },
-      "id": 50
+      "id": 54
     },
     {
       "type": "Feature",
@@ -1819,6 +1921,23 @@
         "order": 146
       },
       "id": 17
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.844232,
+          1.292343
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "name": "Fort Canning",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 140
+      },
+      "id": 53
     },
     {
       "type": "Feature",
@@ -1847,29 +1966,12 @@
         ]
       },
       "properties": {
-        "id": 155,
+        "id": 161,
         "name": "Bright Hill",
         "line": "CM_SingaporeMRT_tel",
         "order": 139
       },
-      "id": 155
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.844232,
-          1.292343
-        ]
-      },
-      "properties": {
-        "id": 49,
-        "name": "Fort Canning",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 138
-      },
-      "id": 49
+      "id": 161
     },
     {
       "type": "Feature",
@@ -1881,12 +1983,12 @@
         ]
       },
       "properties": {
-        "id": 78,
+        "id": 84,
         "name": "Jurong East",
         "line": "SingaporeMRTEastwestLine",
         "order": 137
       },
-      "id": 78
+      "id": 84
     },
     {
       "type": "Feature",
@@ -1898,12 +2000,12 @@
         ]
       },
       "properties": {
-        "id": 48,
+        "id": 52,
         "name": "Bencoolen",
         "line": "SingaporeMRTDowntownLine",
-        "order": 131
+        "order": 133
       },
-      "id": 48
+      "id": 52
     },
     {
       "type": "Feature",
@@ -1927,34 +2029,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.836863,
-          1.372134
+          103.855226,
+          1.305128
         ]
       },
       "properties": {
-        "id": 154,
-        "name": "Mayflower",
-        "line": "CM_SingaporeMRT_tel",
+        "id": 51,
+        "name": "Jalan Besar",
+        "line": "SingaporeMRTDowntownLine",
         "order": 126
       },
-      "id": 154
+      "id": 51
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.855226,
-          1.305128
+          103.836863,
+          1.372134
         ]
       },
       "properties": {
-        "id": 47,
-        "name": "Jalan Besar",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 124
+        "id": 160,
+        "name": "Mayflower",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 126
       },
-      "id": 47
+      "id": 160
     },
     {
       "type": "Feature",
@@ -1966,12 +2068,12 @@
         ]
       },
       "properties": {
-        "id": 77,
+        "id": 83,
         "name": "Chinese Garden",
         "line": "SingaporeMRTEastwestLine",
         "order": 121
       },
-      "id": 77
+      "id": 83
     },
     {
       "type": "Feature",
@@ -1983,12 +2085,12 @@
         ]
       },
       "properties": {
-        "id": 126,
+        "id": 132,
         "name": "Yew Tee",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 120
       },
-      "id": 126
+      "id": 132
     },
     {
       "type": "Feature",
@@ -2017,12 +2119,12 @@
         ]
       },
       "properties": {
-        "id": 46,
+        "id": 50,
         "name": "Bendemeer",
         "line": "SingaporeMRTDowntownLine",
-        "order": 111
+        "order": 113
       },
-      "id": 46
+      "id": 50
     },
     {
       "type": "Feature",
@@ -2046,34 +2148,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.836731,
-          1.384849
+          103.872015,
+          1.321593
         ]
       },
       "properties": {
-        "id": 153,
-        "name": "Lentor",
-        "line": "CM_SingaporeMRT_tel",
+        "id": 49,
+        "name": "Geylang Bahru",
+        "line": "SingaporeMRTDowntownLine",
         "order": 104
       },
-      "id": 153
+      "id": 49
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.872015,
-          1.321593
+          103.836731,
+          1.384849
         ]
       },
       "properties": {
-        "id": 45,
-        "name": "Geylang Bahru",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 102
+        "id": 159,
+        "name": "Lentor",
+        "line": "CM_SingaporeMRT_tel",
+        "order": 104
       },
-      "id": 45
+      "id": 159
     },
     {
       "type": "Feature",
@@ -2085,12 +2187,12 @@
         ]
       },
       "properties": {
-        "id": 125,
+        "id": 131,
         "name": "Choa Chu Kang",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 100
       },
-      "id": 125
+      "id": 131
     },
     {
       "type": "Feature",
@@ -2102,12 +2204,12 @@
         ]
       },
       "properties": {
-        "id": 76,
+        "id": 82,
         "name": "Lakeside",
         "line": "SingaporeMRTEastwestLine",
         "order": 99
       },
-      "id": 76
+      "id": 82
     },
     {
       "type": "Feature",
@@ -2119,12 +2221,12 @@
         ]
       },
       "properties": {
-        "id": 188,
+        "id": 196,
         "name": "Senja",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 94
       },
-      "id": 188
+      "id": 196
     },
     {
       "type": "Feature",
@@ -2153,12 +2255,12 @@
         ]
       },
       "properties": {
-        "id": 44,
+        "id": 48,
         "name": "Mattar",
         "line": "SingaporeMRTDowntownLine",
-        "order": 91
+        "order": 93
       },
-      "id": 44
+      "id": 48
     },
     {
       "type": "Feature",
@@ -2170,12 +2272,12 @@
         ]
       },
       "properties": {
-        "id": 75,
+        "id": 81,
         "name": "Boon Lay",
         "line": "SingaporeMRTEastwestLine",
         "order": 89
       },
-      "id": 75
+      "id": 81
     },
     {
       "type": "Feature",
@@ -2187,12 +2289,12 @@
         ]
       },
       "properties": {
-        "id": 152,
+        "id": 158,
         "name": "Springleaf",
         "line": "CM_SingaporeMRT_tel",
         "order": 89
       },
-      "id": 152
+      "id": 158
     },
     {
       "type": "Feature",
@@ -2221,12 +2323,12 @@
         ]
       },
       "properties": {
-        "id": 187,
+        "id": 195,
         "name": "Jelapang",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 84
       },
-      "id": 187
+      "id": 195
     },
     {
       "type": "Feature",
@@ -2238,12 +2340,12 @@
         ]
       },
       "properties": {
-        "id": 43,
+        "id": 47,
         "name": "MacPherson",
         "line": "SingaporeMRTDowntownLine",
-        "order": 81
+        "order": 83
       },
-      "id": 43
+      "id": 47
     },
     {
       "type": "Feature",
@@ -2255,12 +2357,29 @@
         ]
       },
       "properties": {
-        "id": 74,
+        "id": 80,
         "name": "Pioneer",
         "line": "SingaporeMRTEastwestLine",
         "order": 81
       },
-      "id": 74
+      "id": 80
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.899357,
+          1.33001
+        ]
+      },
+      "properties": {
+        "id": 46,
+        "name": "Ubi",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 79
+      },
+      "id": 46
     },
     {
       "type": "Feature",
@@ -2284,34 +2403,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.899357,
-          1.33001
+          103.769593,
+          1.387792
         ]
       },
       "properties": {
-        "id": 42,
-        "name": "Ubi",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 77
+        "id": 194,
+        "name": "Segar",
+        "line": "SingaporeLRTBukitPanjangLine",
+        "order": 75
       },
-      "id": 42
+      "id": 194
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.769593,
-          1.387792
+          103.908657,
+          1.334994
         ]
       },
       "properties": {
-        "id": 186,
-        "name": "Segar",
-        "line": "SingaporeLRTBukitPanjangLine",
-        "order": 75
+        "id": 45,
+        "name": "Kaki Bukit ",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 71
       },
-      "id": 186
+      "id": 45
     },
     {
       "type": "Feature",
@@ -2335,51 +2454,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.908657,
-          1.334994
-        ]
-      },
-      "properties": {
-        "id": 41,
-        "name": "Kaki Bukit ",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 69
-      },
-      "id": 41
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           103.7708,
           1.38455
         ]
       },
       "properties": {
-        "id": 185,
+        "id": 193,
         "name": "Fajar",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 65
       },
-      "id": 185
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.822483,
-          1.265284
-        ]
-      },
-      "properties": {
-        "id": 121,
-        "name": "HarbourFront",
-        "line": "SingaporeMRTNortheastLine",
-        "order": 63
-      },
-      "id": 121
+      "id": 193
     },
     {
       "type": "Feature",
@@ -2391,12 +2476,29 @@
         ]
       },
       "properties": {
-        "id": 40,
+        "id": 44,
         "name": "Bedok North",
         "line": "SingaporeMRTDowntownLine",
-        "order": 62
+        "order": 64
       },
-      "id": 40
+      "id": 44
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.822483,
+          1.265284
+        ]
+      },
+      "properties": {
+        "id": 127,
+        "name": "HarbourFront",
+        "line": "SingaporeMRTNortheastLine",
+        "order": 63
+      },
+      "id": 127
     },
     {
       "type": "Feature",
@@ -2408,12 +2510,12 @@
         ]
       },
       "properties": {
-        "id": 124,
+        "id": 130,
         "name": "Bukit Gombak",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 57
       },
-      "id": 124
+      "id": 130
     },
     {
       "type": "Feature",
@@ -2425,12 +2527,12 @@
         ]
       },
       "properties": {
-        "id": 120,
+        "id": 126,
         "name": "Outram Park",
         "line": "SingaporeMRTNortheastLine",
         "order": 56
       },
-      "id": 120
+      "id": 126
     },
     {
       "type": "Feature",
@@ -2442,46 +2544,12 @@
         ]
       },
       "properties": {
-        "id": 119,
+        "id": 125,
         "name": "Chinatown",
         "line": "SingaporeMRTNortheastLine",
         "order": 55
       },
-      "id": 119
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.846869,
-          1.288981
-        ]
-      },
-      "properties": {
-        "id": 118,
-        "name": "Clarke Quay",
-        "line": "SingaporeMRTNortheastLine",
-        "order": 53
-      },
-      "id": 118
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.772644,
-          1.380055
-        ]
-      },
-      "properties": {
-        "id": 184,
-        "name": "Bangkit",
-        "line": "SingaporeLRTBukitPanjangLine",
-        "order": 53
-      },
-      "id": 184
+      "id": 125
     },
     {
       "type": "Feature",
@@ -2493,12 +2561,46 @@
         ]
       },
       "properties": {
-        "id": 39,
+        "id": 43,
         "name": "Bedok Reservoir",
         "line": "SingaporeMRTDowntownLine",
-        "order": 52
+        "order": 54
       },
-      "id": 39
+      "id": 43
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.846869,
+          1.288981
+        ]
+      },
+      "properties": {
+        "id": 124,
+        "name": "Clarke Quay",
+        "line": "SingaporeMRTNortheastLine",
+        "order": 53
+      },
+      "id": 124
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.772644,
+          1.380055
+        ]
+      },
+      "properties": {
+        "id": 192,
+        "name": "Bangkit",
+        "line": "SingaporeLRTBukitPanjangLine",
+        "order": 53
+      },
+      "id": 192
     },
     {
       "type": "Feature",
@@ -2527,12 +2629,12 @@
         ]
       },
       "properties": {
-        "id": 73,
+        "id": 79,
         "name": "Joo Koon",
         "line": "SingaporeMRTEastwestLine",
         "order": 49
       },
-      "id": 73
+      "id": 79
     },
     {
       "type": "Feature",
@@ -2544,12 +2646,12 @@
         ]
       },
       "properties": {
-        "id": 183,
+        "id": 191,
         "name": "Pending",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 49
       },
-      "id": 183
+      "id": 191
     },
     {
       "type": "Feature",
@@ -2561,12 +2663,12 @@
         ]
       },
       "properties": {
-        "id": 117,
+        "id": 123,
         "name": "Dhoby Ghaut",
         "line": "SingaporeMRTNortheastLine",
         "order": 44
       },
-      "id": 117
+      "id": 123
     },
     {
       "type": "Feature",
@@ -2578,12 +2680,12 @@
         ]
       },
       "properties": {
-        "id": 182,
+        "id": 190,
         "name": "Petir",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 44
       },
-      "id": 182
+      "id": 190
     },
     {
       "type": "Feature",
@@ -2612,12 +2714,12 @@
         ]
       },
       "properties": {
-        "id": 38,
+        "id": 42,
         "name": "Tampines West",
         "line": "SingaporeMRTDowntownLine",
-        "order": 41
+        "order": 43
       },
-      "id": 38
+      "id": 42
     },
     {
       "type": "Feature",
@@ -2629,12 +2731,12 @@
         ]
       },
       "properties": {
-        "id": 116,
+        "id": 122,
         "name": "Little India",
         "line": "SingaporeMRTNortheastLine",
         "order": 40
       },
-      "id": 116
+      "id": 122
     },
     {
       "type": "Feature",
@@ -2646,12 +2748,12 @@
         ]
       },
       "properties": {
-        "id": 228,
+        "id": 236,
         "name": "Renjong",
         "line": "SingaporeLRTSengkangLine",
         "order": 39
       },
-      "id": 228
+      "id": 236
     },
     {
       "type": "Feature",
@@ -2675,34 +2777,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.854392,
-          1.312668
+          103.943061,
+          1.35524
         ]
       },
       "properties": {
-        "id": 115,
-        "name": "Farrer Park",
-        "line": "SingaporeMRTNortheastLine",
+        "id": 41,
+        "name": "Tampines",
+        "line": "SingaporeMRTDowntownLine",
         "order": 37
       },
-      "id": 115
+      "id": 41
     },
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          103.943061,
-          1.35524
+          103.854392,
+          1.312668
         ]
       },
       "properties": {
-        "id": 37,
-        "name": "Tampines",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 35
+        "id": 121,
+        "name": "Farrer Park",
+        "line": "SingaporeMRTNortheastLine",
+        "order": 37
       },
-      "id": 37
+      "id": 121
     },
     {
       "type": "Feature",
@@ -2714,12 +2816,12 @@
         ]
       },
       "properties": {
-        "id": 123,
+        "id": 129,
         "name": "Bukit Batok",
         "line": "SingaporeMRTNorthsouthLine",
         "order": 35
       },
-      "id": 123
+      "id": 129
     },
     {
       "type": "Feature",
@@ -2731,12 +2833,12 @@
         ]
       },
       "properties": {
-        "id": 151,
+        "id": 157,
         "name": "Woodlands South",
         "line": "CM_SingaporeMRT_tel",
         "order": 35
       },
-      "id": 151
+      "id": 157
     },
     {
       "type": "Feature",
@@ -2748,12 +2850,12 @@
         ]
       },
       "properties": {
-        "id": 181,
+        "id": 189,
         "name": "Bukit Panjang",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 35
       },
-      "id": 181
+      "id": 189
     },
     {
       "type": "Feature",
@@ -2765,12 +2867,12 @@
         ]
       },
       "properties": {
-        "id": 227,
+        "id": 235,
         "name": "Tongkang",
         "line": "SingaporeLRTSengkangLine",
         "order": 35
       },
-      "id": 227
+      "id": 235
     },
     {
       "type": "Feature",
@@ -2782,12 +2884,12 @@
         ]
       },
       "properties": {
-        "id": 72,
+        "id": 78,
         "name": "Gul Circle",
         "line": "SingaporeMRTEastwestLine",
         "order": 33
       },
-      "id": 72
+      "id": 78
     },
     {
       "type": "Feature",
@@ -2799,12 +2901,12 @@
         ]
       },
       "properties": {
-        "id": 114,
+        "id": 120,
         "name": "Boon Keng",
         "line": "SingaporeMRTNortheastLine",
         "order": 32
       },
-      "id": 114
+      "id": 120
     },
     {
       "type": "Feature",
@@ -2816,12 +2918,12 @@
         ]
       },
       "properties": {
-        "id": 113,
+        "id": 119,
         "name": "Potong Pasir",
         "line": "SingaporeMRTNortheastLine",
         "order": 29
       },
-      "id": 113
+      "id": 119
     },
     {
       "type": "Feature",
@@ -2833,12 +2935,12 @@
         ]
       },
       "properties": {
-        "id": 211,
+        "id": 219,
         "name": "Sam Kee",
         "line": "SingaporeLRTPunggolLine",
         "order": 29
       },
-      "id": 211
+      "id": 219
     },
     {
       "type": "Feature",
@@ -2850,12 +2952,12 @@
         ]
       },
       "properties": {
-        "id": 226,
+        "id": 234,
         "name": "Layar",
         "line": "SingaporeLRTSengkangLine",
         "order": 29
       },
-      "id": 226
+      "id": 234
     },
     {
       "type": "Feature",
@@ -2879,17 +2981,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.955007,
+          1.356149
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "name": "Tampines East",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 27
+      },
+      "id": 40
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.870754,
           1.339197
         ]
       },
       "properties": {
-        "id": 112,
+        "id": 118,
         "name": "Woodleigh",
         "line": "SingaporeMRTNortheastLine",
         "order": 26
       },
-      "id": 112
+      "id": 118
     },
     {
       "type": "Feature",
@@ -2901,12 +3020,12 @@
         ]
       },
       "properties": {
-        "id": 180,
+        "id": 188,
         "name": "Phoenix",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 26
       },
-      "id": 180
+      "id": 188
     },
     {
       "type": "Feature",
@@ -2918,29 +3037,12 @@
         ]
       },
       "properties": {
-        "id": 210,
+        "id": 218,
         "name": "Teck Lee",
         "line": "SingaporeLRTPunggolLine",
         "order": 26
       },
-      "id": 210
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.955007,
-          1.356149
-        ]
-      },
-      "properties": {
-        "id": 36,
-        "name": "Tampines East",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 25
-      },
-      "id": 36
+      "id": 218
     },
     {
       "type": "Feature",
@@ -2952,12 +3054,12 @@
         ]
       },
       "properties": {
-        "id": 103,
+        "id": 109,
         "name": "Expo",
         "line": "SingaporeMRTEastwestLine",
         "order": 22
       },
-      "id": 103
+      "id": 109
     },
     {
       "type": "Feature",
@@ -2969,12 +3071,12 @@
         ]
       },
       "properties": {
-        "id": 111,
+        "id": 117,
         "name": "Serangoon",
         "line": "SingaporeMRTNortheastLine",
         "order": 22
       },
-      "id": 111
+      "id": 117
     },
     {
       "type": "Feature",
@@ -2986,12 +3088,12 @@
         ]
       },
       "properties": {
-        "id": 225,
+        "id": 233,
         "name": "Fernvale",
         "line": "SingaporeLRTSengkangLine",
         "order": 22
       },
-      "id": 225
+      "id": 233
     },
     {
       "type": "Feature",
@@ -3020,12 +3122,12 @@
         ]
       },
       "properties": {
-        "id": 110,
+        "id": 116,
         "name": "Kovan",
         "line": "SingaporeMRTNortheastLine",
         "order": 21
       },
-      "id": 110
+      "id": 116
     },
     {
       "type": "Feature",
@@ -3037,12 +3139,12 @@
         ]
       },
       "properties": {
-        "id": 218,
+        "id": 226,
         "name": "Ranggung",
         "line": "SingaporeLRTSengkangLine",
         "order": 20
       },
-      "id": 218
+      "id": 226
     },
     {
       "type": "Feature",
@@ -3054,12 +3156,12 @@
         ]
       },
       "properties": {
-        "id": 71,
+        "id": 77,
         "name": "Tuas Crescent",
         "line": "SingaporeMRTEastwestLine",
         "order": 19
       },
-      "id": 71
+      "id": 77
     },
     {
       "type": "Feature",
@@ -3071,12 +3173,12 @@
         ]
       },
       "properties": {
-        "id": 209,
+        "id": 217,
         "name": "Punggol Point",
         "line": "SingaporeLRTPunggolLine",
         "order": 19
       },
-      "id": 209
+      "id": 217
     },
     {
       "type": "Feature",
@@ -3088,12 +3190,12 @@
         ]
       },
       "properties": {
-        "id": 109,
+        "id": 115,
         "name": "Hougang",
         "line": "SingaporeMRTNortheastLine",
         "order": 17
       },
-      "id": 109
+      "id": 115
     },
     {
       "type": "Feature",
@@ -3105,12 +3207,12 @@
         ]
       },
       "properties": {
-        "id": 179,
+        "id": 187,
         "name": "Teck Whye",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 17
       },
-      "id": 179
+      "id": 187
     },
     {
       "type": "Feature",
@@ -3122,12 +3224,12 @@
         ]
       },
       "properties": {
-        "id": 108,
+        "id": 114,
         "name": "Buangkok",
         "line": "SingaporeMRTNortheastLine",
         "order": 16
       },
-      "id": 108
+      "id": 114
     },
     {
       "type": "Feature",
@@ -3139,12 +3241,12 @@
         ]
       },
       "properties": {
-        "id": 224,
+        "id": 232,
         "name": "Thanggam",
         "line": "SingaporeLRTSengkangLine",
         "order": 16
       },
-      "id": 224
+      "id": 232
     },
     {
       "type": "Feature",
@@ -3156,12 +3258,12 @@
         ]
       },
       "properties": {
-        "id": 150,
+        "id": 156,
         "name": "Woodlands",
         "line": "CM_SingaporeMRT_tel",
         "order": 14
       },
-      "id": 150
+      "id": 156
     },
     {
       "type": "Feature",
@@ -3173,12 +3275,12 @@
         ]
       },
       "properties": {
-        "id": 208,
+        "id": 216,
         "name": "Samudera",
         "line": "SingaporeLRTPunggolLine",
         "order": 14
       },
-      "id": 208
+      "id": 216
     },
     {
       "type": "Feature",
@@ -3190,12 +3292,12 @@
         ]
       },
       "properties": {
-        "id": 217,
+        "id": 225,
         "name": "Kangkar",
         "line": "SingaporeLRTSengkangLine",
         "order": 14
       },
-      "id": 217
+      "id": 225
     },
     {
       "type": "Feature",
@@ -3207,12 +3309,12 @@
         ]
       },
       "properties": {
-        "id": 70,
+        "id": 76,
         "name": "Tuas West Road",
         "line": "SingaporeMRTEastwestLine",
         "order": 13
       },
-      "id": 70
+      "id": 76
     },
     {
       "type": "Feature",
@@ -3224,12 +3326,12 @@
         ]
       },
       "properties": {
-        "id": 107,
+        "id": 113,
         "name": "Sengkang",
         "line": "SingaporeMRTNortheastLine",
         "order": 13
       },
-      "id": 107
+      "id": 113
     },
     {
       "type": "Feature",
@@ -3241,12 +3343,12 @@
         ]
       },
       "properties": {
-        "id": 207,
+        "id": 215,
         "name": "Nibong",
         "line": "SingaporeLRTPunggolLine",
         "order": 12
       },
-      "id": 207
+      "id": 215
     },
     {
       "type": "Feature",
@@ -3258,12 +3360,12 @@
         ]
       },
       "properties": {
-        "id": 216,
+        "id": 224,
         "name": "Bakau",
         "line": "SingaporeLRTSengkangLine",
         "order": 12
       },
-      "id": 216
+      "id": 224
     },
     {
       "type": "Feature",
@@ -3287,17 +3389,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.961346,
+          1.341665
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "name": "Upper Changi",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 11
+      },
+      "id": 39
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.74903,
           1.378599
         ]
       },
       "properties": {
-        "id": 178,
+        "id": 186,
         "name": "Keat Hong",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 11
       },
-      "id": 178
+      "id": 186
     },
     {
       "type": "Feature",
@@ -3309,12 +3428,12 @@
         ]
       },
       "properties": {
-        "id": 202,
+        "id": 210,
         "name": "Damai",
         "line": "SingaporeLRTPunggolLine",
         "order": 11
       },
-      "id": 202
+      "id": 210
     },
     {
       "type": "Feature",
@@ -3326,12 +3445,12 @@
         ]
       },
       "properties": {
-        "id": 206,
+        "id": 214,
         "name": "Sumang",
         "line": "SingaporeLRTPunggolLine",
         "order": 11
       },
-      "id": 206
+      "id": 214
     },
     {
       "type": "Feature",
@@ -3343,12 +3462,12 @@
         ]
       },
       "properties": {
-        "id": 223,
+        "id": 231,
         "name": "Kupang",
         "line": "SingaporeLRTSengkangLine",
         "order": 11
       },
-      "id": 223
+      "id": 231
     },
     {
       "type": "Feature",
@@ -3360,12 +3479,12 @@
         ]
       },
       "properties": {
-        "id": 201,
+        "id": 209,
         "name": "Oasis",
         "line": "SingaporeLRTPunggolLine",
         "order": 10
       },
-      "id": 201
+      "id": 209
     },
     {
       "type": "Feature",
@@ -3377,29 +3496,12 @@
         ]
       },
       "properties": {
-        "id": 30,
+        "id": 34,
         "name": "Bayfront",
         "line": "SingaporeMRTCircleLine",
         "order": 9
       },
-      "id": 30
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.961346,
-          1.341665
-        ]
-      },
-      "properties": {
-        "id": 35,
-        "name": "Upper Changi",
-        "line": "SingaporeMRTDowntownLine",
-        "order": 9
-      },
-      "id": 35
+      "id": 34
     },
     {
       "type": "Feature",
@@ -3411,12 +3513,12 @@
         ]
       },
       "properties": {
-        "id": 106,
+        "id": 112,
         "name": "Punggol",
         "line": "SingaporeMRTNortheastLine",
         "order": 9
       },
-      "id": 106
+      "id": 112
     },
     {
       "type": "Feature",
@@ -3428,12 +3530,12 @@
         ]
       },
       "properties": {
-        "id": 177,
+        "id": 185,
         "name": "South View",
         "line": "SingaporeLRTBukitPanjangLine",
         "order": 9
       },
-      "id": 177
+      "id": 185
     },
     {
       "type": "Feature",
@@ -3445,12 +3547,12 @@
         ]
       },
       "properties": {
-        "id": 200,
+        "id": 208,
         "name": "Kadaloor",
         "line": "SingaporeLRTPunggolLine",
         "order": 9
       },
-      "id": 200
+      "id": 208
     },
     {
       "type": "Feature",
@@ -3462,12 +3564,12 @@
         ]
       },
       "properties": {
-        "id": 205,
+        "id": 213,
         "name": "Soo Teck",
         "line": "SingaporeLRTPunggolLine",
         "order": 9
       },
-      "id": 205
+      "id": 213
     },
     {
       "type": "Feature",
@@ -3479,12 +3581,12 @@
         ]
       },
       "properties": {
-        "id": 215,
+        "id": 223,
         "name": "Rumbia",
         "line": "SingaporeLRTSengkangLine",
         "order": 9
       },
-      "id": 215
+      "id": 223
     },
     {
       "type": "Feature",
@@ -3496,12 +3598,12 @@
         ]
       },
       "properties": {
-        "id": 222,
+        "id": 230,
         "name": "Farmway",
         "line": "SingaporeLRTSengkangLine",
         "order": 9
       },
-      "id": 222
+      "id": 230
     },
     {
       "type": "Feature",
@@ -3530,12 +3632,12 @@
         ]
       },
       "properties": {
-        "id": 199,
+        "id": 207,
         "name": "Riviera",
         "line": "SingaporeLRTPunggolLine",
         "order": 7
       },
-      "id": 199
+      "id": 207
     },
     {
       "type": "Feature",
@@ -3547,12 +3649,12 @@
         ]
       },
       "properties": {
-        "id": 221,
+        "id": 229,
         "name": "Cheng Lim",
         "line": "SingaporeLRTSengkangLine",
         "order": 7
       },
-      "id": 221
+      "id": 229
     },
     {
       "type": "Feature",
@@ -3564,12 +3666,12 @@
         ]
       },
       "properties": {
-        "id": 214,
+        "id": 222,
         "name": "Compassvale",
         "line": "SingaporeLRTSengkangLine",
         "order": 6
       },
-      "id": 214
+      "id": 222
     },
     {
       "type": "Feature",
@@ -3581,12 +3683,12 @@
         ]
       },
       "properties": {
-        "id": 198,
+        "id": 206,
         "name": "Coral Edge",
         "line": "SingaporeLRTPunggolLine",
         "order": 5
       },
-      "id": 198
+      "id": 206
     },
     {
       "type": "Feature",
@@ -3598,12 +3700,29 @@
         ]
       },
       "properties": {
-        "id": 197,
+        "id": 205,
         "name": "Meridian",
         "line": "SingaporeLRTPunggolLine",
         "order": 3
       },
-      "id": 197
+      "id": 205
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.962182,
+          1.335552
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "name": "Expo",
+        "line": "SingaporeMRTDowntownLine",
+        "order": 2
+      },
+      "id": 38
     },
     {
       "type": "Feature",
@@ -3615,23 +3734,23 @@
         ]
       },
       "properties": {
-        "id": 196,
+        "id": 204,
         "name": "Cove",
         "line": "SingaporeLRTPunggolLine",
         "order": 1
       },
-      "id": 196
+      "id": 204
     }
   ],
   "properties": {
-    "totalStations": 213,
+    "totalStations": 220,
     "stationsPerLine": {
-      "SingaporeMRTCircleLine": 30,
-      "SingaporeMRTDowntownLine": 35,
+      "SingaporeMRTCircleLine": 33,
+      "SingaporeMRTDowntownLine": 37,
       "SingaporeMRTEastwestLine": 35,
       "SingaporeMRTNortheastLine": 17,
       "SingaporeMRTNorthsouthLine": 27,
-      "CM_SingaporeMRT_tel": 27,
+      "CM_SingaporeMRT_tel": 29,
       "SingaporeLRTBukitPanjangLine": 13,
       "SingaporeLRTPunggolLine": 15,
       "SingaporeLRTSengkangLine": 14
